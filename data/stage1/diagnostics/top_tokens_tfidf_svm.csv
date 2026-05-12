@@ -1,0 +1,101 @@
+model_name,direction,rank,feature,weight
+tfidf_linear_svm,OR_PRESENT,1,structure,0.48459586071219757
+tfidf_linear_svm,OR_PRESENT,2,that,0.4134005145696742
+tfidf_linear_svm,OR_PRESENT,3,resources,0.3999520585534977
+tfidf_linear_svm,OR_PRESENT,4,any evaluation,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,5,constraints,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,6,constraints resources,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,7,could,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,8,could support,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,9,evaluation,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,10,evaluation or,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,11,execution,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,12,or execution,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,13,resources and,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,14,stops,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,15,stops before,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,16,vignette stops,0.3598016969255194
+tfidf_linear_svm,OR_PRESENT,17,the vignette,0.3223012391033531
+tfidf_linear_svm,OR_PRESENT,18,vignette,0.3223012391033531
+tfidf_linear_svm,OR_PRESENT,19,any,0.3166015860013523
+tfidf_linear_svm,OR_PRESENT,20,before,0.3166015860013523
+tfidf_linear_svm,OR_PRESENT,21,before any,0.3166015860013523
+tfidf_linear_svm,OR_PRESENT,22,and timing,0.31647507614785547
+tfidf_linear_svm,OR_PRESENT,23,as evidence,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,24,cue as,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,25,evidence,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,26,evidence of,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,27,linking,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,28,linking similar,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,29,of repeatable,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,30,repeatable structure,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,31,similar constraints,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,32,structure could,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,33,structure linking,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,34,that structure,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,35,timing that,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,36,while the,0.3116804719091899
+tfidf_linear_svm,OR_PRESENT,37,arrangement,0.3112816785786221
+tfidf_linear_svm,OR_PRESENT,38,similar,0.30357434833051156
+tfidf_linear_svm,OR_PRESENT,39,timing,0.2946700206245209
+tfidf_linear_svm,OR_PRESENT,40,support,0.29408191937313005
+tfidf_linear_svm,OR_PRESENT,41,of,0.27264127235220065
+tfidf_linear_svm,OR_PRESENT,42,actor treats,0.2716866401291172
+tfidf_linear_svm,OR_PRESENT,43,treats,0.2308243837886815
+tfidf_linear_svm,OR_PRESENT,44,treats the,0.2308243837886815
+tfidf_linear_svm,OR_PRESENT,45,or,0.2284828039569388
+tfidf_linear_svm,OR_PRESENT,46,routine,0.2055484796836446
+tfidf_linear_svm,OR_PRESENT,47,for,0.201491187169681
+tfidf_linear_svm,OR_PRESENT,48,links,0.1976240814928729
+tfidf_linear_svm,OR_PRESENT,49,while,0.1769521974320626
+tfidf_linear_svm,OR_PRESENT,50,users,0.17122828184279074
+tfidf_linear_svm,OR_ABSENT,1,the,-0.5850900432848508
+tfidf_linear_svm,OR_ABSENT,2,from,-0.3720095642384431
+tfidf_linear_svm,OR_ABSENT,3,is,-0.3640533170447481
+tfidf_linear_svm,OR_ABSENT,4,mechanism,-0.3553433183518029
+tfidf_linear_svm,OR_ABSENT,5,value,-0.3553433183518029
+tfidf_linear_svm,OR_ABSENT,6,value mechanism,-0.3553433183518029
+tfidf_linear_svm,OR_ABSENT,7,immediate,-0.35270489908327235
+tfidf_linear_svm,OR_ABSENT,8,the immediate,-0.35270489908327235
+tfidf_linear_svm,OR_ABSENT,9,from the,-0.3501279087037614
+tfidf_linear_svm,OR_ABSENT,10,response,-0.34434591413340015
+tfidf_linear_svm,OR_ABSENT,11,inside,-0.33499945884163457
+tfidf_linear_svm,OR_ABSENT,12,inside the,-0.33499945884163457
+tfidf_linear_svm,OR_ABSENT,13,keeps,-0.33499945884163457
+tfidf_linear_svm,OR_ABSENT,14,response keeps,-0.33499945884163457
+tfidf_linear_svm,OR_ABSENT,15,the response,-0.33499945884163457
+tfidf_linear_svm,OR_ABSENT,16,no,-0.31519452273672666
+tfidf_linear_svm,OR_ABSENT,17,immediate case,-0.3151157370803491
+tfidf_linear_svm,OR_ABSENT,18,case so,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,19,cue inside,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,20,drawn,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,21,drawn from,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,22,facts,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,23,is drawn,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,24,keeps the,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,25,mechanism is,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,26,no repeatable,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,27,repeatable value,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,28,shared facts,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,29,so,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,30,so no,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,31,the shared,-0.29632497165547705
+tfidf_linear_svm,OR_ABSENT,32,shared,-0.24124711222930004
+tfidf_linear_svm,OR_ABSENT,33,entries,-0.2059583989883964
+tfidf_linear_svm,OR_ABSENT,34,staff to,-0.17559472811098153
+tfidf_linear_svm,OR_ABSENT,35,but,-0.17383373086786197
+tfidf_linear_svm,OR_ABSENT,36,case,-0.1616549245675571
+tfidf_linear_svm,OR_ABSENT,37,the entries,-0.15495384025118078
+tfidf_linear_svm,OR_ABSENT,38,but the,-0.15379784956645406
+tfidf_linear_svm,OR_ABSENT,39,signal,-0.12922119205091015
+tfidf_linear_svm,OR_ABSENT,40,actor even,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,41,as recurring,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,42,drawing,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,43,drawing reusable,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,44,entries as,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,45,even,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,46,even labels,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,47,immediate procedure,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,48,keeps them,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,49,labels,-0.1267183619065439
+tfidf_linear_svm,OR_ABSENT,50,labels the,-0.1267183619065439

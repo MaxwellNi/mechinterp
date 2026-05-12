@@ -1,0 +1,11 @@
+default_models:
+  - tfidf_logistic_regression
+  - tfidf_linear_svm
+  - style_logistic_regression
+feature_notes:
+  lexical: "Word and bigram TF-IDF features diagnose label-specific wording."
+  style: "Counts and ratios diagnose shallow surface cues such as length, punctuation, modality, and action wording."
+reporting:
+  top_k_tokens: 50
+  write_pair_scores: true
+  write_markdown_report: true

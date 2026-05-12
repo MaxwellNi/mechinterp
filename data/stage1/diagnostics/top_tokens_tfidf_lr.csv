@@ -1,0 +1,101 @@
+model_name,direction,rank,feature,weight
+tfidf_logistic_regression,OR_PRESENT,1,structure,0.7963060435933628
+tfidf_logistic_regression,OR_PRESENT,2,that,0.6267558647412624
+tfidf_logistic_regression,OR_PRESENT,3,resources,0.6081390413575277
+tfidf_logistic_regression,OR_PRESENT,4,any evaluation,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,5,constraints,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,6,constraints resources,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,7,could,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,8,could support,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,9,evaluation,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,10,evaluation or,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,11,execution,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,12,or execution,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,13,resources and,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,14,stops,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,15,stops before,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,16,vignette stops,0.5450249241114142
+tfidf_logistic_regression,OR_PRESENT,17,as evidence,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,18,cue as,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,19,evidence,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,20,evidence of,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,21,linking,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,22,linking similar,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,23,of repeatable,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,24,repeatable structure,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,25,similar constraints,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,26,structure could,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,27,structure linking,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,28,that structure,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,29,timing that,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,30,while the,0.510660685335781
+tfidf_logistic_regression,OR_PRESENT,31,similar,0.5008530405311514
+tfidf_logistic_regression,OR_PRESENT,32,the vignette,0.4831046227315353
+tfidf_logistic_regression,OR_PRESENT,33,vignette,0.4831046227315353
+tfidf_logistic_regression,OR_PRESENT,34,and timing,0.48117123032544523
+tfidf_logistic_regression,OR_PRESENT,35,any,0.48106465976299195
+tfidf_logistic_regression,OR_PRESENT,36,before,0.48106465976299195
+tfidf_logistic_regression,OR_PRESENT,37,before any,0.48106465976299195
+tfidf_logistic_regression,OR_PRESENT,38,support,0.461631170210508
+tfidf_logistic_regression,OR_PRESENT,39,actor treats,0.45904477906516916
+tfidf_logistic_regression,OR_PRESENT,40,timing,0.45577945093260336
+tfidf_logistic_regression,OR_PRESENT,41,of,0.44768476414936853
+tfidf_logistic_regression,OR_PRESENT,42,treats,0.39664815942741005
+tfidf_logistic_regression,OR_PRESENT,43,treats the,0.39664815942741005
+tfidf_logistic_regression,OR_PRESENT,44,arrangement,0.35239910864391566
+tfidf_logistic_regression,OR_PRESENT,45,or,0.34801763162506044
+tfidf_logistic_regression,OR_PRESENT,46,routine,0.31666994523047726
+tfidf_logistic_regression,OR_PRESENT,47,for,0.3148764529341389
+tfidf_logistic_regression,OR_PRESENT,48,while,0.2875597232034867
+tfidf_logistic_regression,OR_PRESENT,49,users,0.24468180886972715
+tfidf_logistic_regression,OR_PRESENT,50,links,0.23611646590035104
+tfidf_logistic_regression,OR_ABSENT,1,the,-0.8958918077891012
+tfidf_logistic_regression,OR_ABSENT,2,from,-0.6012519950865184
+tfidf_logistic_regression,OR_ABSENT,3,is,-0.5893812607678065
+tfidf_logistic_regression,OR_ABSENT,4,from the,-0.5610189072175364
+tfidf_logistic_regression,OR_ABSENT,5,immediate,-0.5411034754549952
+tfidf_logistic_regression,OR_ABSENT,6,the immediate,-0.5411034754549952
+tfidf_logistic_regression,OR_ABSENT,7,mechanism,-0.534677960529156
+tfidf_logistic_regression,OR_ABSENT,8,value,-0.534677960529156
+tfidf_logistic_regression,OR_ABSENT,9,value mechanism,-0.534677960529156
+tfidf_logistic_regression,OR_ABSENT,10,response,-0.5215995649255614
+tfidf_logistic_regression,OR_ABSENT,11,immediate case,-0.5146085833134679
+tfidf_logistic_regression,OR_ABSENT,12,no,-0.5063477333992115
+tfidf_logistic_regression,OR_ABSENT,13,inside,-0.5042335493258725
+tfidf_logistic_regression,OR_ABSENT,14,inside the,-0.5042335493258725
+tfidf_logistic_regression,OR_ABSENT,15,keeps,-0.5042335493258725
+tfidf_logistic_regression,OR_ABSENT,16,response keeps,-0.5042335493258725
+tfidf_logistic_regression,OR_ABSENT,17,the response,-0.5042335493258725
+tfidf_logistic_regression,OR_ABSENT,18,case so,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,19,cue inside,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,20,drawn,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,21,drawn from,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,22,facts,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,23,is drawn,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,24,keeps the,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,25,mechanism is,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,26,no repeatable,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,27,repeatable value,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,28,shared facts,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,29,so,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,30,so no,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,31,the shared,-0.4754785688281223
+tfidf_logistic_regression,OR_ABSENT,32,shared,-0.3817734876204619
+tfidf_logistic_regression,OR_ABSENT,33,case,-0.2638243761450066
+tfidf_logistic_regression,OR_ABSENT,34,entries,-0.25431527893294903
+tfidf_logistic_regression,OR_ABSENT,35,staff to,-0.23682768366464577
+tfidf_logistic_regression,OR_ABSENT,36,but,-0.22566231727702457
+tfidf_logistic_regression,OR_ABSENT,37,signal,-0.21474109214000092
+tfidf_logistic_regression,OR_ABSENT,38,but the,-0.1878345450442418
+tfidf_logistic_regression,OR_ABSENT,39,rule,-0.1841214536857504
+tfidf_logistic_regression,OR_ABSENT,40,the entries,-0.18085161925091195
+tfidf_logistic_regression,OR_ABSENT,41,and asks,-0.18054785400428416
+tfidf_logistic_regression,OR_ABSENT,42,asks,-0.18054785400428416
+tfidf_logistic_regression,OR_ABSENT,43,signal the,-0.1636559710742278
+tfidf_logistic_regression,OR_ABSENT,44,the signal,-0.1636559710742278
+tfidf_logistic_regression,OR_ABSENT,45,issue,-0.1580410532574729
+tfidf_logistic_regression,OR_ABSENT,46,issue as,-0.1580410532574729
+tfidf_logistic_regression,OR_ABSENT,47,the issue,-0.1580410532574729
+tfidf_logistic_regression,OR_ABSENT,48,the cases,-0.15060351639465291
+tfidf_logistic_regression,OR_ABSENT,49,structure is,-0.1479850397242351
+tfidf_logistic_regression,OR_ABSENT,50,record,-0.14021218804665678

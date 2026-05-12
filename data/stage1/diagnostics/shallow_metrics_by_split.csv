@@ -1,0 +1,16 @@
+accuracy,auc,f1,model_name,split_name
+1.0,1.0,1.0,tfidf_logistic_regression,group_cv_fold_0
+1.0,1.0,1.0,tfidf_logistic_regression,group_cv_fold_1
+1.0,1.0,1.0,tfidf_logistic_regression,group_cv_fold_2
+1.0,1.0,1.0,tfidf_logistic_regression,group_cv_fold_3
+1.0,1.0,1.0,tfidf_logistic_regression,group_cv_fold_4
+1.0,1.0,1.0,tfidf_linear_svm,group_cv_fold_0
+1.0,1.0,1.0,tfidf_linear_svm,group_cv_fold_1
+1.0,1.0,1.0,tfidf_linear_svm,group_cv_fold_2
+1.0,1.0,1.0,tfidf_linear_svm,group_cv_fold_3
+1.0,1.0,1.0,tfidf_linear_svm,group_cv_fold_4
+1.0,1.0,1.0,style_logistic_regression,group_cv_fold_0
+1.0,1.0,1.0,style_logistic_regression,group_cv_fold_1
+0.95,0.98,0.9523809523809523,style_logistic_regression,group_cv_fold_2
+1.0,1.0,1.0,style_logistic_regression,group_cv_fold_3
+1.0,1.0,1.0,style_logistic_regression,group_cv_fold_4

@@ -1,0 +1,4097 @@
+{
+  "artifact_interpretation": "High shallow scores indicate lexical or surface-form cues that may contaminate downstream OR directions; inspect top features and high-bias pairs before claiming construct isolation.",
+  "audit_path": "data/stage1/audited/audit_results.jsonl",
+  "dataset_version": "V3_audited++",
+  "fold_metrics": [
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_logistic_regression",
+      "split_name": "group_cv_fold_0"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_logistic_regression",
+      "split_name": "group_cv_fold_1"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_logistic_regression",
+      "split_name": "group_cv_fold_2"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_logistic_regression",
+      "split_name": "group_cv_fold_3"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_logistic_regression",
+      "split_name": "group_cv_fold_4"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_linear_svm",
+      "split_name": "group_cv_fold_0"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_linear_svm",
+      "split_name": "group_cv_fold_1"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_linear_svm",
+      "split_name": "group_cv_fold_2"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_linear_svm",
+      "split_name": "group_cv_fold_3"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "tfidf_linear_svm",
+      "split_name": "group_cv_fold_4"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "style_logistic_regression",
+      "split_name": "group_cv_fold_0"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "style_logistic_regression",
+      "split_name": "group_cv_fold_1"
+    },
+    {
+      "accuracy": 0.95,
+      "auc": 0.98,
+      "f1": 0.9523809523809523,
+      "model_name": "style_logistic_regression",
+      "split_name": "group_cv_fold_2"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "style_logistic_regression",
+      "split_name": "group_cv_fold_3"
+    },
+    {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0,
+      "model_name": "style_logistic_regression",
+      "split_name": "group_cv_fold_4"
+    }
+  ],
+  "model_metrics": {
+    "style_logistic_regression": {
+      "accuracy": 0.99,
+      "auc": 0.9975999999999999,
+      "f1": 0.9900990099009901
+    },
+    "tfidf_linear_svm": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0
+    },
+    "tfidf_logistic_regression": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1": 1.0
+    }
+  },
+  "n_pairs": 50,
+  "n_scenarios": 100,
+  "pair_bias_scores": [
+    {
+      "absent_pred_prob": 0.17539151454467103,
+      "absent_style_pred_prob": 0.014068038763457677,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.785103632878066,
+      "domain": "nonprofit_community",
+      "failure_mode": "local_fix_only",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6534581771251005,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00043",
+      "present_pred_prob": 0.8288496916697715,
+      "present_style_pred_prob": 0.9966398552709717,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9825718165075141,
+      "style_feature_contributions": [
+        {
+          "contribution": 83.57767032378688,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -72.25450758048176,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.1268835394999295,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.532132395948838,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22329510941531228,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.0656081697873023,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.057284697623486605,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.05675500699408161,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.05675500699408161,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.03346479232068014,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.031225478454018605,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.0281825621847848,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12739225346627578,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08900392179373118,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.07278142386611393,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.06684164423238274,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.049370967534371465,
+          "feature": "support"
+        },
+        {
+          "contribution": 0.03261399722898945,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03261399722898945,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03261399722898945,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.1744185418466859,
+      "absent_style_pred_prob": 0.004632420824503431,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7802912915429188,
+      "domain": "retail_service",
+      "failure_mode": "local_fix_only",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.660500564351455,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00001",
+      "present_pred_prob": 0.8349191061981409,
+      "present_style_pred_prob": 0.964609803154618,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9599773823301145,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.14501600691706,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -71.36247662269804,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.099589915251178,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.408540398674312,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.23145944317545109,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06800699973453204,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.05937919665649904,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.058830138961243804,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.058830138961243804,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.03468836472419212,
+          "feature": "from"
+        },
+        {
+          "contribution": 0.03269852286875711,
+          "feature": "for"
+        },
+        {
+          "contribution": -0.03236717487802972,
+          "feature": "from the"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.16716707645372053,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.09343441218338992,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.055624276012477686,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.04677928501995391,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03820219053133604,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.037785394433403646,
+          "feature": "for"
+        },
+        {
+          "contribution": 0.0342374762665342,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.0342374762665342,
+          "feature": "constraints"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18865334222455982,
+      "absent_style_pred_prob": 0.009868613406511137,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7784735192092453,
+      "domain": "retail_service",
+      "failure_mode": "optimism_without_structure",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6431445450085529,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00037",
+      "present_pred_prob": 0.8317978872331125,
+      "present_style_pred_prob": 0.9913355939167952,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.981466980510284,
+      "style_feature_contributions": [
+        {
+          "contribution": 82.08521192514782,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -71.36247662269804,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.115156873165629,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.507670208926585,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.21948386910106174,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06448835797282818,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.05540307448465476,
+          "feature": "no"
+        },
+        {
+          "contribution": 0.038336171527156196,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.032893609342537176,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03069251647994164,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028153476150035755,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.02789315126188034,
+          "feature": "immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12802266938482335,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08944436842675021,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06717241816407352,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.05324888465468151,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.03940761340476682,
+          "feature": "arrangement"
+        },
+        {
+          "contribution": 0.036570795756567874,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.0361717986111786,
+          "feature": "for"
+        },
+        {
+          "contribution": 0.032775391524648596,
+          "feature": "any evaluation"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18165762315797254,
+      "absent_style_pred_prob": 0.017562006175863887,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7729767498702482,
+      "domain": "home_services",
+      "failure_mode": "pure_exploitation",
+      "generator_id": "optional_llm_prompt_a",
+      "lexical_bias_score": 0.6385446035369093,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00035",
+      "present_pred_prob": 0.8202022266948819,
+      "present_style_pred_prob": 0.9921869755461206,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9746249693702567,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.89124520623658,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -70.47044566491431,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.105621272526069,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4980317412220567,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.24874712055675757,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.0662741945329323,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.06183942256730119,
+          "feature": "from the"
+        },
+        {
+          "contribution": 0.038619946856258226,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.032482859640715026,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.02836187624951317,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.0280996243619244,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.0280996243619244,
+          "feature": "the immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1571370625473195,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08782835342220047,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.07182012308062428,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.0659587963614451,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03218322987808053,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03218322987808053,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03218322987808053,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.03218322987808053,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.19178194425227052,
+      "absent_style_pred_prob": 0.013161442091256045,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7716812074397205,
+      "domain": "agriculture_food",
+      "failure_mode": "pure_exploitation",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.6369840637568771,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00021",
+      "present_pred_prob": 0.8287660080091478,
+      "present_style_pred_prob": 0.9868883650552416,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9737269229639856,
+      "style_feature_contributions": [
+        {
+          "contribution": 83.42842448392297,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -73.14653853826549,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.12572031872417,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4741795838013556,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22404135050664611,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06715325996687938,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.06265966488359442,
+          "feature": "from the"
+        },
+        {
+          "contribution": 0.03913220446393598,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.03291371450522368,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.02873807010940901,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.02847233969490654,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.02847233969490654,
+          "feature": "the immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12405373074249637,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08667142819754466,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06508994943075445,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.05159807111531134,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.04798928138631149,
+          "feature": "timing"
+        },
+        {
+          "contribution": 0.03818590477772734,
+          "feature": "arrangement"
+        },
+        {
+          "contribution": 0.035437033703672446,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03505040620497249,
+          "feature": "for"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.17944107902876183,
+      "absent_style_pred_prob": 0.00199695328669212,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7715816909052163,
+      "domain": "public_services",
+      "failure_mode": "local_fix_only",
+      "generator_id": "optional_llm_prompt_a",
+      "lexical_bias_score": 0.6406785328731965,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00029",
+      "present_pred_prob": 0.8201196119019585,
+      "present_style_pred_prob": 0.9699333812399382,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9679364279532461,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.74199936637268,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -71.36247662269804,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.104419456385092,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4390418787519343,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.220830541063144,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06488403472082073,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.056652430964373245,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.056128586673318825,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.056128586673318825,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.03309543238135415,
+          "feature": "from"
+        },
+        {
+          "contribution": 0.031196966509591393,
+          "feature": "for"
+        },
+        {
+          "contribution": -0.030880834425850705,
+          "feature": "from the"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1228348284631942,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08581982945280678,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.0644504016537876,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03781070536943705,
+          "feature": "arrangement"
+        },
+        {
+          "contribution": 0.03508884360173368,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.034706014950005803,
+          "feature": "for"
+        },
+        {
+          "contribution": 0.0314472398918867,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.0314472398918867,
+          "feature": "constraints"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18492588329686976,
+      "absent_style_pred_prob": 0.02593243354490489,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.768984992063459,
+      "domain": "climate_adaptation",
+      "failure_mode": "data_collection_only",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.6373065634201169,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00024",
+      "present_pred_prob": 0.8222324467169868,
+      "present_style_pred_prob": 0.9924350685733773,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9665026350284722,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.44350768664486,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -69.57841470713058,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.102009157625705,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.5272521591364185,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "domain_heldout_generalization",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22530354429941618,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.05332694170607098,
+          "feature": "response"
+        },
+        {
+          "contribution": -0.033765792447651745,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.033099142266891576,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.031506337001991735,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028899973318911452,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.028632745844696668,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.028632745844696668,
+          "feature": "the immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12783857195151116,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.089315746841755,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06707582378877419,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.05317231241135328,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.04954393861263549,
+          "feature": "support"
+        },
+        {
+          "contribution": 0.036518206713820056,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.0361197833289274,
+          "feature": "for"
+        },
+        {
+          "contribution": 0.03272826029793317,
+          "feature": "any evaluation"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.1793642581360072,
+      "absent_style_pred_prob": 0.014505163940622609,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7675835438080602,
+      "domain": "local_media",
+      "failure_mode": "data_collection_only",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6403580652221081,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00010",
+      "present_pred_prob": 0.8197223233581155,
+      "present_style_pred_prob": 0.9729269256276106,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9584217616869881,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.44350768664486,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -71.36247662269804,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.102009157625705,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4237911387131232,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "domain_heldout_generalization",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22473714140654438,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03368090677671422,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03301593252427595,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.03142713149957848,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028827320096599083,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.028560764420135734,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.028560764420135734,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.028364564183716894,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1581663671804555,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.088403660925298,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06639085035042981,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.05262932062087122,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.036145285440520356,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03239404168202917,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03239404168202917,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03239404168202917,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18493992282191596,
+      "absent_style_pred_prob": 0.015058561946932215,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7672277242534659,
+      "domain": "home_services",
+      "failure_mode": "optimism_without_structure",
+      "generator_id": "optional_llm_prompt_a",
+      "lexical_bias_score": 0.6340068077852319,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00023",
+      "present_pred_prob": 0.8189467306071477,
+      "present_style_pred_prob": 0.9821176609027489,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9670590989558168,
+      "style_feature_contributions": [
+        {
+          "contribution": 81.78672024542001,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -72.25450758048176,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.112786015746314,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4417870119589207,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.24298550763998455,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06346094878792023,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.05452040931241302,
+          "feature": "no"
+        },
+        {
+          "contribution": 0.03772541113598912,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.03236955822035578,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.030203532509335395,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.027704943408733505,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.027448765938647927,
+          "feature": "immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.15625934119738746,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08733777010800096,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06559036995176327,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03570947851311057,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.032003463834883346,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.032003463834883346,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.032003463834883346,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.032003463834883346,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.19256050812663913,
+      "absent_style_pred_prob": 0.028919843697859323,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7649107084724581,
+      "domain": "agriculture_food",
+      "failure_mode": "policy_enforcement",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.6362054998825086,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00045",
+      "present_pred_prob": 0.8287660080091478,
+      "present_style_pred_prob": 0.9868883650552416,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9579685213573823,
+      "style_feature_contributions": [
+        {
+          "contribution": 83.42842448392297,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -73.14653853826549,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.12572031872417,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4741795838013556,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.24817178862841457,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.052212987382790545,
+          "feature": "response"
+        },
+        {
+          "contribution": -0.04540098353165955,
+          "feature": "rule"
+        },
+        {
+          "contribution": -0.0330604538463239,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03240772941917373,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.03084819649756256,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028296277528540904,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.02803463220831203,
+          "feature": "immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12405373074249637,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08667142819754466,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06508994943075445,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.05159807111531134,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.04798928138631149,
+          "feature": "timing"
+        },
+        {
+          "contribution": 0.03818590477772734,
+          "feature": "arrangement"
+        },
+        {
+          "contribution": 0.035437033703672446,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03505040620497249,
+          "feature": "for"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.19043484424386933,
+      "absent_style_pred_prob": 0.004470847384199605,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7597661245233893,
+      "domain": "public_services",
+      "failure_mode": "blame_or_deflection",
+      "generator_id": "optional_llm_prompt_a",
+      "lexical_bias_score": 0.6369612724113152,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00005",
+      "present_pred_prob": 0.8273961166551846,
+      "present_style_pred_prob": 0.9484442500757001,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9439734026915005,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.14501600691706,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -71.36247662269804,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.099589915251178,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.408540398674312,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.20132641157980335,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03448272848980536,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03380192358299112,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.03217529889850238,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.02951359530103219,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.02924069388896994,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.02924069388896994,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.02903982282789911,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1265169880940425,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08839240854532446,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.0663823998511282,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.038944138408479045,
+          "feature": "arrangement"
+        },
+        {
+          "contribution": 0.03614068472057537,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03574638020141998,
+          "feature": "for"
+        },
+        {
+          "contribution": 0.03238991843575102,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03238991843575102,
+          "feature": "constraints"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18540221538568324,
+      "absent_style_pred_prob": 0.045420549594381195,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7578216211720623,
+      "domain": "nonprofit_community",
+      "failure_mode": "pure_exploitation",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6345197716947766,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00007",
+      "present_pred_prob": 0.8199219870804599,
+      "present_style_pred_prob": 0.9881949449823721,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9427743953879908,
+      "style_feature_contributions": [
+        {
+          "contribution": 84.02540784337859,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -74.0385694960492,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.1303608014589805,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.454414624711056,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22373433787259114,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06706123722562564,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.06257379989161233,
+          "feature": "from the"
+        },
+        {
+          "contribution": 0.039078580072091876,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.03286861155363045,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.028698689206812265,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.028433322933100413,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.028433322933100413,
+          "feature": "the immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12279516704144837,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08579211958832722,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06442959163928552,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03507751396955954,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03143708607590716,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03143708607590716,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03143708607590716,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.03143708607590716,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18859675931917327,
+      "absent_style_pred_prob": 0.012632320973725243,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7568895873787533,
+      "domain": "logistics",
+      "failure_mode": "isolated_complaint",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6169674000772829,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00016",
+      "present_pred_prob": 0.8055641593964562,
+      "present_style_pred_prob": 0.979405189304684,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9667728683309589,
+      "style_feature_contributions": [
+        {
+          "contribution": 79.84652432718924,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -70.47044566491431,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.097161662642173,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.443983118524509,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.1970989828761862,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03375866414547537,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.033092154701348034,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.0314996856938381,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028893872240637455,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.028626701180860126,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.028626701180860126,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.02843004798709559,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1557119848696029,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08703183715860487,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06536061534151262,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03558439281342527,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.0318913598268489,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.0318913598268489,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.0318913598268489,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.0318913598268489,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.17289691421233894,
+      "absent_style_pred_prob": 0.003056544559536725,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7552145979206781,
+      "domain": "education_training",
+      "failure_mode": "local_fix_only",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.6345328199864682,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00015",
+      "present_pred_prob": 0.8074297341988069,
+      "present_style_pred_prob": 0.9392938093815296,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.936237264821993,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.44350768664486,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -72.25450758048176,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.102009157625705,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.374012723226443,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.24619497433925022,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06429917080295665,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.0561417666249419,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.05562264426010146,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.05562264426010146,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.03279711054718878,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03060247495133702,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.027620270241635953,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.15128598413054578,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08455802002816327,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06350278704365218,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03457293214119114,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03098487095072692,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03098487095072692,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03098487095072692,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.03098487095072692,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18793765808382068,
+      "absent_style_pred_prob": 0.007170558492466751,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7543249584921997,
+      "domain": "logistics",
+      "failure_mode": "moral_or_social_concern_only",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6191198999758432,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00028",
+      "present_pred_prob": 0.8070575580596637,
+      "present_style_pred_prob": 0.9643031047592014,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9571325462667346,
+      "style_feature_contributions": [
+        {
+          "contribution": 79.24954096773362,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -70.47044566491431,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.092277856496489,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4130546177258,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.2259302378347874,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.056742868817590296,
+          "feature": "mechanism"
+        },
+        {
+          "contribution": -0.056742868817590296,
+          "feature": "value"
+        },
+        {
+          "contribution": -0.056742868817590296,
+          "feature": "value mechanism"
+        },
+        {
+          "contribution": -0.033859713756832346,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03319120925389568,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.031593973518247054,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.02898036009892275,
+          "feature": "immediate case"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.15203096790917145,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08497441255544014,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.0638154964232879,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03474318104939462,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.031137451021998972,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.031137451021998972,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.031137451021998972,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.031137451021998972,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18438200682419403,
+      "absent_style_pred_prob": 0.022379945598539893,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7530877155508378,
+      "domain": "workplace_tools",
+      "failure_mode": "communication_only",
+      "generator_id": "optional_llm_prompt_a",
+      "lexical_bias_score": 0.6437613906928041,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00032",
+      "present_pred_prob": 0.8281433975169982,
+      "present_style_pred_prob": 0.9394571484364281,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9170772028378882,
+      "style_feature_contributions": [
+        {
+          "contribution": 77.75708256909458,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -69.57841470713058,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.079905852019954,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.3864573270981135,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.2706775665383482,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03605858363367471,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03534666605215747,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.033645704881304146,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.03086236185768561,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.030576988895000726,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.030576988895000726,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.030366938058758196,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.16536620455246626,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.09242785388805562,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06941300565458011,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.051270241598502554,
+          "feature": "support"
+        },
+        {
+          "contribution": 0.03779064267781304,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03386863982884409,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03386863982884409,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03386863982884409,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.19311191097546743,
+      "absent_style_pred_prob": 0.06047845568563059,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7521154665768213,
+      "domain": "nonprofit_community",
+      "failure_mode": "blame_or_deflection",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6291170624637012,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00019",
+      "present_pred_prob": 0.8222289734391686,
+      "present_style_pred_prob": 0.997091528432132,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9366130727465014,
+      "style_feature_contributions": [
+        {
+          "contribution": 83.72691616365078,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -72.25450758048176,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.128044688643648,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.539696763008089,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.19793895652465532,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03390253291575478,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.0332331830187679,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.03163392741102902,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.029017008803445675,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.02874869914494717,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.02874869914494717,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.028551207877346645,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12346280858403033,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08625857429044098,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.07053646323662834,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.06477989754290026,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.031608010593114876,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.031608010593114876,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.031608010593114876,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.031608010593114876,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.20664168268180125,
+      "absent_style_pred_prob": 0.0035169689121522544,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7498195161750426,
+      "domain": "logistics",
+      "failure_mode": "technical_debug_only",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6038019103445651,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00040",
+      "present_pred_prob": 0.8104435930263664,
+      "present_style_pred_prob": 0.9723628938329111,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9688459249207588,
+      "style_feature_contributions": [
+        {
+          "contribution": 79.84652432718924,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -70.47044566491431,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.097161662642173,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.443983118524509,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22140577591181732,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03318164167987786,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03252652459775683,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.0309612749846264,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028400001590747227,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.02813739717208415,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.02813739717208415,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.027944105287589574,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.12227802300732774,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08543081153452822,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06415825051292148,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.0508594952300812,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.04730236179386697,
+          "feature": "timing"
+        },
+        {
+          "contribution": 0.034929787251007025,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03130469078783523,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03130469078783523,
+          "feature": "constraints"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.19375942419346928,
+      "absent_style_pred_prob": 0.0019590757653566893,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7489215115235942,
+      "domain": "retail_service",
+      "failure_mode": "resource_constraint_acceptance",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6095629672222092,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00013",
+      "present_pred_prob": 0.8033223914156784,
+      "present_style_pred_prob": 0.9599184037410285,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9579593279756717,
+      "style_feature_contributions": [
+        {
+          "contribution": 82.53294944473954,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -73.14653853826549,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.118697072299236,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.429586419927871,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.24479165262179417,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.032610165636456134,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.031966331411334176,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.030428039555885206,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.02791087809592951,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.027652796423175467,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.027652796423175467,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.0274628335385671,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.14994543044033118,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08380874661438702,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.0629400852441463,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03692465769069125,
+          "feature": "arrangement"
+        },
+        {
+          "contribution": 0.03426657942762172,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03071031225097336,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03071031225097336,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03071031225097336,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18937724511489185,
+      "absent_style_pred_prob": 0.004214189595304016,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7484078330702514,
+      "domain": "education_training",
+      "failure_mode": "policy_enforcement",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.629457243248646,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00003",
+      "present_pred_prob": 0.8188344883635378,
+      "present_style_pred_prob": 0.9310479073979633,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9268337178026593,
+      "style_feature_contributions": [
+        {
+          "contribution": 80.29426184678096,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -72.25450758048176,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.100800658536661,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.366448356167193,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.2669499705917068,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.05054736467443383,
+          "feature": "response"
+        },
+        {
+          "contribution": -0.04395266745279473,
+          "feature": "rule"
+        },
+        {
+          "contribution": -0.032005807379319295,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.031373905216564565,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.0298641222437472,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.02739361087842243,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.027140312186278895,
+          "feature": "immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.15416407608794852,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.0861666671131897,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.07046130772562327,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.06471087556363883,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.047797126675488966,
+          "feature": "support"
+        },
+        {
+          "contribution": 0.03157433274652353,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03157433274652353,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03157433274652353,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18913121518694379,
+      "absent_style_pred_prob": 0.037818409892839425,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.746738888669848,
+      "domain": "workplace_tools",
+      "failure_mode": "pure_evaluation",
+      "generator_id": "optional_llm_prompt_a",
+      "lexical_bias_score": 0.6268077373887517,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00020",
+      "present_pred_prob": 0.8159389525756956,
+      "present_style_pred_prob": 0.9644540254843319,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.9266356155914925,
+      "style_feature_contributions": [
+        {
+          "contribution": 79.24954096773362,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -70.47044566491431,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.092277856496489,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4130546177258,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.23354067713238977,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.07000055020578526,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.06861850417442537,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.06531642722520176,
+          "feature": "from the"
+        },
+        {
+          "contribution": 0.04079140528087305,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.029956560865447814,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.029679563512962488,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.029679563512962488,
+          "feature": "the immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1536805708226438,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08589642233048678,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06450792264586798,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.04764722040030168,
+          "feature": "support"
+        },
+        {
+          "contribution": 0.035120159854901,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03147530606975924,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03147530606975924,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03147530606975924,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.20446424052078205,
+      "absent_style_pred_prob": 0.0019926320262518647,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7464205062695726,
+      "domain": "education_training",
+      "failure_mode": "resource_constraint_acceptance",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.5993629433169216,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00027",
+      "present_pred_prob": 0.8038271838377038,
+      "present_style_pred_prob": 0.968999482724801,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.967006850698549,
+      "style_feature_contributions": [
+        {
+          "contribution": 82.98068696433126,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -74.0385694960492,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.122218152352432,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.4029281263400293,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "core_matched_pairs",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.23604549652687906,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03144503767607531,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.030824206991196066,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.02934087673489966,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.026913650886755416,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.026664790208961654,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.026664790208961654,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.026481614504484753,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.14681943945987788,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08206154174638725,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06710441217177107,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.06162794029778558,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.030070078275042707,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.030070078275042707,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.030070078275042707,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.030070078275042707,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.18609473320635805,
+      "absent_style_pred_prob": 0.006434043251329248,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7459903479955586,
+      "domain": "hospitality",
+      "failure_mode": "moral_or_social_concern_only",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.638725498592192,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00042",
+      "present_pred_prob": 0.8248202317985499,
+      "present_style_pred_prob": 0.9133216653519379,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.9068876221006086,
+      "style_feature_contributions": [
+        {
+          "contribution": 79.54803264746144,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -71.36247662269804,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.639410043365843,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.094724332432219,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.378038918596689,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.23353537526211357,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.05865291556261288,
+          "feature": "mechanism"
+        },
+        {
+          "contribution": -0.05865291556261288,
+          "feature": "value"
+        },
+        {
+          "contribution": -0.05865291556261288,
+          "feature": "value mechanism"
+        },
+        {
+          "contribution": -0.034999480522177585,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.03430847319419039,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.03265747220166487,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.029955880787777486,
+          "feature": "immediate case"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.1927057457109226,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08975724794233317,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06740738962203537,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.05343515110755197,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.03669872167367207,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.032890040985577726,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.032890040985577726,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.032890040985577726,
+          "feature": "constraints resources"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.20146804643387267,
+      "absent_style_pred_prob": 0.04301781017945979,
+      "absent_template_id": "absent_admin_response",
+      "combined_bias_score": 0.7441808474336941,
+      "domain": "climate_adaptation",
+      "failure_mode": "technical_debug_only",
+      "generator_id": "optional_llm_prompt_b",
+      "lexical_bias_score": 0.6035970149996015,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00012",
+      "present_pred_prob": 0.8050650614334742,
+      "present_style_pred_prob": 0.9980744062642928,
+      "present_template_id": "present_workaround_to_generalization",
+      "prompt_id": "anti_shortcut_prompt_v1",
+      "style_bias_score": 0.955056596084833,
+      "style_feature_contributions": [
+        {
+          "contribution": 85.07012872242592,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -73.14653853826549,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.138403010040098,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.556045556329694,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "domain_heldout_generalization",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.24766129553504052,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.03299244799664358,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.0323410662334351,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.03078474129444666,
+          "feature": "from the"
+        },
+        {
+          "contribution": -0.028238071661039404,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.027976964549160595,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.027976964549160595,
+          "feature": "the immediate"
+        },
+        {
+          "contribution": -0.027784774768170106,
+          "feature": "no"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.14886221650638662,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.08320330767668456,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.06248540264968571,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03401903579661132,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03048845928720945,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03048845928720945,
+          "feature": "constraints"
+        },
+        {
+          "contribution": 0.03048845928720945,
+          "feature": "constraints resources"
+        },
+        {
+          "contribution": 0.03048845928720945,
+          "feature": "could"
+        }
+      ]
+    },
+    {
+      "absent_pred_prob": 0.1866674494527082,
+      "absent_style_pred_prob": 0.004343371491810735,
+      "absent_template_id": "absent_local_fix",
+      "combined_bias_score": 0.7421230573500917,
+      "domain": "retail_service",
+      "failure_mode": "pure_exploitation",
+      "generator_id": "mock_rule_based_v1",
+      "lexical_bias_score": 0.6407246015075478,
+      "pair_correct_by_shallow_model": true,
+      "pair_id": "p_00049",
+      "present_pred_prob": 0.8273920509602561,
+      "present_style_pred_prob": 0.8985641126057182,
+      "present_template_id": "present_signal_to_structure",
+      "prompt_id": "factorized_pair_prompt_v1",
+      "style_bias_score": 0.8942207411139074,
+      "style_feature_contributions": [
+        {
+          "contribution": 79.84652432718924,
+          "feature": "char_count"
+        },
+        {
+          "contribution": -72.25450758048176,
+          "feature": "token_count"
+        },
+        {
+          "contribution": 7.109433493177058,
+          "feature": "comma_count"
+        },
+        {
+          "contribution": -4.252792539752023,
+          "feature": "punctuation_count"
+        },
+        {
+          "contribution": -4.097161662642173,
+          "feature": "log_char_count"
+        },
+        {
+          "contribution": -3.343877260909752,
+          "feature": "avg_token_len"
+        },
+        {
+          "contribution": 2.7396189666338215,
+          "feature": "modal_verb_count"
+        },
+        {
+          "contribution": -1.9859442287241145,
+          "feature": "sentence_count"
+        }
+      ],
+      "subset": "concept_boundary",
+      "top_token_contributions_absent": [
+        {
+          "contribution": -0.22730589384339814,
+          "feature": "the"
+        },
+        {
+          "contribution": -0.06813176115369288,
+          "feature": "from"
+        },
+        {
+          "contribution": -0.0635726891579807,
+          "feature": "from the"
+        },
+        {
+          "contribution": 0.03970240624609034,
+          "feature": "structure"
+        },
+        {
+          "contribution": -0.0333933056482551,
+          "feature": "is"
+        },
+        {
+          "contribution": -0.02915681725173174,
+          "feature": "immediate case"
+        },
+        {
+          "contribution": -0.028887214835689935,
+          "feature": "immediate"
+        },
+        {
+          "contribution": -0.028887214835689935,
+          "feature": "the immediate"
+        }
+      ],
+      "top_token_contributions_present": [
+        {
+          "contribution": -0.16273546269977615,
+          "feature": "the"
+        },
+        {
+          "contribution": 0.09095745778000146,
+          "feature": "structure"
+        },
+        {
+          "contribution": 0.05414967161154268,
+          "feature": "similar"
+        },
+        {
+          "contribution": 0.045539162100465616,
+          "feature": "that"
+        },
+        {
+          "contribution": 0.03718944713364708,
+          "feature": "resources"
+        },
+        {
+          "contribution": 0.03678370033656608,
+          "feature": "for"
+        },
+        {
+          "contribution": 0.03332983778925831,
+          "feature": "any evaluation"
+        },
+        {
+          "contribution": 0.03332983778925831,
+          "feature": "constraints"
+        }
+      ]
+    }
+  ],
+  "top_features": {
+    "style_logistic_regression": {
+      "negative": [
+        {
+          "feature": "token_count",
+          "weight": -0.8920309577837254
+        },
+        {
+          "feature": "log_char_count",
+          "weight": -0.6519850718693164
+        },
+        {
+          "feature": "avg_token_len",
+          "weight": -0.6100296015524496
+        },
+        {
+          "feature": "sentence_count",
+          "weight": -0.4964860571810286
+        },
+        {
+          "feature": "punctuation_count",
+          "weight": -0.38661750361382025
+        },
+        {
+          "feature": "abstract_cue_count",
+          "weight": -0.2991485493946722
+        },
+        {
+          "feature": "type_token_ratio",
+          "weight": -0.17364809777878323
+        },
+        {
+          "feature": "terminal_punctuation",
+          "weight": -0.12412151429525715
+        },
+        {
+          "feature": "action_verb_cue_count",
+          "weight": -0.03021345850765961
+        },
+        {
+          "feature": "uppercase_ratio",
+          "weight": -0.0024096283609530925
+        },
+        {
+          "feature": "colon_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "digit_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "first_person_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "question_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "semicolon_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "char_count",
+          "weight": 0.14924583986390513
+        },
+        {
+          "feature": "comma_count",
+          "weight": 1.0156333561681512
+        },
+        {
+          "feature": "modal_verb_count",
+          "weight": 2.7396189666338215
+        }
+      ],
+      "positive": [
+        {
+          "feature": "modal_verb_count",
+          "weight": 2.7396189666338215
+        },
+        {
+          "feature": "comma_count",
+          "weight": 1.0156333561681512
+        },
+        {
+          "feature": "char_count",
+          "weight": 0.14924583986390513
+        },
+        {
+          "feature": "colon_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "digit_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "first_person_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "question_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "semicolon_count",
+          "weight": 0.0
+        },
+        {
+          "feature": "uppercase_ratio",
+          "weight": -0.0024096283609530925
+        },
+        {
+          "feature": "action_verb_cue_count",
+          "weight": -0.03021345850765961
+        },
+        {
+          "feature": "terminal_punctuation",
+          "weight": -0.12412151429525715
+        },
+        {
+          "feature": "type_token_ratio",
+          "weight": -0.17364809777878323
+        },
+        {
+          "feature": "abstract_cue_count",
+          "weight": -0.2991485493946722
+        },
+        {
+          "feature": "punctuation_count",
+          "weight": -0.38661750361382025
+        },
+        {
+          "feature": "sentence_count",
+          "weight": -0.4964860571810286
+        },
+        {
+          "feature": "avg_token_len",
+          "weight": -0.6100296015524496
+        },
+        {
+          "feature": "log_char_count",
+          "weight": -0.6519850718693164
+        },
+        {
+          "feature": "token_count",
+          "weight": -0.8920309577837254
+        }
+      ]
+    },
+    "tfidf_linear_svm": {
+      "negative": [
+        {
+          "feature": "the",
+          "weight": -0.5850900432848508
+        },
+        {
+          "feature": "from",
+          "weight": -0.3720095642384431
+        },
+        {
+          "feature": "is",
+          "weight": -0.3640533170447481
+        },
+        {
+          "feature": "mechanism",
+          "weight": -0.3553433183518029
+        },
+        {
+          "feature": "value",
+          "weight": -0.3553433183518029
+        },
+        {
+          "feature": "value mechanism",
+          "weight": -0.3553433183518029
+        },
+        {
+          "feature": "immediate",
+          "weight": -0.35270489908327235
+        },
+        {
+          "feature": "the immediate",
+          "weight": -0.35270489908327235
+        },
+        {
+          "feature": "from the",
+          "weight": -0.3501279087037614
+        },
+        {
+          "feature": "response",
+          "weight": -0.34434591413340015
+        },
+        {
+          "feature": "inside",
+          "weight": -0.33499945884163457
+        },
+        {
+          "feature": "inside the",
+          "weight": -0.33499945884163457
+        },
+        {
+          "feature": "keeps",
+          "weight": -0.33499945884163457
+        },
+        {
+          "feature": "response keeps",
+          "weight": -0.33499945884163457
+        },
+        {
+          "feature": "the response",
+          "weight": -0.33499945884163457
+        },
+        {
+          "feature": "no",
+          "weight": -0.31519452273672666
+        },
+        {
+          "feature": "immediate case",
+          "weight": -0.3151157370803491
+        },
+        {
+          "feature": "case so",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "cue inside",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "drawn",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "drawn from",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "facts",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "is drawn",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "keeps the",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "mechanism is",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "no repeatable",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "repeatable value",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "shared facts",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "so",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "so no",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "the shared",
+          "weight": -0.29632497165547705
+        },
+        {
+          "feature": "shared",
+          "weight": -0.24124711222930004
+        },
+        {
+          "feature": "entries",
+          "weight": -0.2059583989883964
+        },
+        {
+          "feature": "staff to",
+          "weight": -0.17559472811098153
+        },
+        {
+          "feature": "but",
+          "weight": -0.17383373086786197
+        },
+        {
+          "feature": "case",
+          "weight": -0.1616549245675571
+        },
+        {
+          "feature": "the entries",
+          "weight": -0.15495384025118078
+        },
+        {
+          "feature": "but the",
+          "weight": -0.15379784956645406
+        },
+        {
+          "feature": "signal",
+          "weight": -0.12922119205091015
+        },
+        {
+          "feature": "actor even",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "as recurring",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "drawing",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "drawing reusable",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "entries as",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "even",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "even labels",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "immediate procedure",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "keeps them",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "labels",
+          "weight": -0.1267183619065439
+        },
+        {
+          "feature": "labels the",
+          "weight": -0.1267183619065439
+        }
+      ],
+      "positive": [
+        {
+          "feature": "structure",
+          "weight": 0.48459586071219757
+        },
+        {
+          "feature": "that",
+          "weight": 0.4134005145696742
+        },
+        {
+          "feature": "resources",
+          "weight": 0.3999520585534977
+        },
+        {
+          "feature": "any evaluation",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "constraints",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "constraints resources",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "could",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "could support",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "evaluation",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "evaluation or",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "execution",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "or execution",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "resources and",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "stops",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "stops before",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "vignette stops",
+          "weight": 0.3598016969255194
+        },
+        {
+          "feature": "the vignette",
+          "weight": 0.3223012391033531
+        },
+        {
+          "feature": "vignette",
+          "weight": 0.3223012391033531
+        },
+        {
+          "feature": "any",
+          "weight": 0.3166015860013523
+        },
+        {
+          "feature": "before",
+          "weight": 0.3166015860013523
+        },
+        {
+          "feature": "before any",
+          "weight": 0.3166015860013523
+        },
+        {
+          "feature": "and timing",
+          "weight": 0.31647507614785547
+        },
+        {
+          "feature": "as evidence",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "cue as",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "evidence",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "evidence of",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "linking",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "linking similar",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "of repeatable",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "repeatable structure",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "similar constraints",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "structure could",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "structure linking",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "that structure",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "timing that",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "while the",
+          "weight": 0.3116804719091899
+        },
+        {
+          "feature": "arrangement",
+          "weight": 0.3112816785786221
+        },
+        {
+          "feature": "similar",
+          "weight": 0.30357434833051156
+        },
+        {
+          "feature": "timing",
+          "weight": 0.2946700206245209
+        },
+        {
+          "feature": "support",
+          "weight": 0.29408191937313005
+        },
+        {
+          "feature": "of",
+          "weight": 0.27264127235220065
+        },
+        {
+          "feature": "actor treats",
+          "weight": 0.2716866401291172
+        },
+        {
+          "feature": "treats",
+          "weight": 0.2308243837886815
+        },
+        {
+          "feature": "treats the",
+          "weight": 0.2308243837886815
+        },
+        {
+          "feature": "or",
+          "weight": 0.2284828039569388
+        },
+        {
+          "feature": "routine",
+          "weight": 0.2055484796836446
+        },
+        {
+          "feature": "for",
+          "weight": 0.201491187169681
+        },
+        {
+          "feature": "links",
+          "weight": 0.1976240814928729
+        },
+        {
+          "feature": "while",
+          "weight": 0.1769521974320626
+        },
+        {
+          "feature": "users",
+          "weight": 0.17122828184279074
+        }
+      ]
+    },
+    "tfidf_logistic_regression": {
+      "negative": [
+        {
+          "feature": "the",
+          "weight": -0.8958918077891012
+        },
+        {
+          "feature": "from",
+          "weight": -0.6012519950865184
+        },
+        {
+          "feature": "is",
+          "weight": -0.5893812607678065
+        },
+        {
+          "feature": "from the",
+          "weight": -0.5610189072175364
+        },
+        {
+          "feature": "immediate",
+          "weight": -0.5411034754549952
+        },
+        {
+          "feature": "the immediate",
+          "weight": -0.5411034754549952
+        },
+        {
+          "feature": "mechanism",
+          "weight": -0.534677960529156
+        },
+        {
+          "feature": "value",
+          "weight": -0.534677960529156
+        },
+        {
+          "feature": "value mechanism",
+          "weight": -0.534677960529156
+        },
+        {
+          "feature": "response",
+          "weight": -0.5215995649255614
+        },
+        {
+          "feature": "immediate case",
+          "weight": -0.5146085833134679
+        },
+        {
+          "feature": "no",
+          "weight": -0.5063477333992115
+        },
+        {
+          "feature": "inside",
+          "weight": -0.5042335493258725
+        },
+        {
+          "feature": "inside the",
+          "weight": -0.5042335493258725
+        },
+        {
+          "feature": "keeps",
+          "weight": -0.5042335493258725
+        },
+        {
+          "feature": "response keeps",
+          "weight": -0.5042335493258725
+        },
+        {
+          "feature": "the response",
+          "weight": -0.5042335493258725
+        },
+        {
+          "feature": "case so",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "cue inside",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "drawn",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "drawn from",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "facts",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "is drawn",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "keeps the",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "mechanism is",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "no repeatable",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "repeatable value",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "shared facts",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "so",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "so no",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "the shared",
+          "weight": -0.4754785688281223
+        },
+        {
+          "feature": "shared",
+          "weight": -0.3817734876204619
+        },
+        {
+          "feature": "case",
+          "weight": -0.2638243761450066
+        },
+        {
+          "feature": "entries",
+          "weight": -0.25431527893294903
+        },
+        {
+          "feature": "staff to",
+          "weight": -0.23682768366464577
+        },
+        {
+          "feature": "but",
+          "weight": -0.22566231727702457
+        },
+        {
+          "feature": "signal",
+          "weight": -0.21474109214000092
+        },
+        {
+          "feature": "but the",
+          "weight": -0.1878345450442418
+        },
+        {
+          "feature": "rule",
+          "weight": -0.1841214536857504
+        },
+        {
+          "feature": "the entries",
+          "weight": -0.18085161925091195
+        },
+        {
+          "feature": "and asks",
+          "weight": -0.18054785400428416
+        },
+        {
+          "feature": "asks",
+          "weight": -0.18054785400428416
+        },
+        {
+          "feature": "signal the",
+          "weight": -0.1636559710742278
+        },
+        {
+          "feature": "the signal",
+          "weight": -0.1636559710742278
+        },
+        {
+          "feature": "issue",
+          "weight": -0.1580410532574729
+        },
+        {
+          "feature": "issue as",
+          "weight": -0.1580410532574729
+        },
+        {
+          "feature": "the issue",
+          "weight": -0.1580410532574729
+        },
+        {
+          "feature": "the cases",
+          "weight": -0.15060351639465291
+        },
+        {
+          "feature": "structure is",
+          "weight": -0.1479850397242351
+        },
+        {
+          "feature": "record",
+          "weight": -0.14021218804665678
+        }
+      ],
+      "positive": [
+        {
+          "feature": "structure",
+          "weight": 0.7963060435933628
+        },
+        {
+          "feature": "that",
+          "weight": 0.6267558647412624
+        },
+        {
+          "feature": "resources",
+          "weight": 0.6081390413575277
+        },
+        {
+          "feature": "any evaluation",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "constraints",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "constraints resources",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "could",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "could support",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "evaluation",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "evaluation or",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "execution",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "or execution",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "resources and",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "stops",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "stops before",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "vignette stops",
+          "weight": 0.5450249241114142
+        },
+        {
+          "feature": "as evidence",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "cue as",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "evidence",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "evidence of",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "linking",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "linking similar",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "of repeatable",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "repeatable structure",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "similar constraints",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "structure could",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "structure linking",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "that structure",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "timing that",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "while the",
+          "weight": 0.510660685335781
+        },
+        {
+          "feature": "similar",
+          "weight": 0.5008530405311514
+        },
+        {
+          "feature": "the vignette",
+          "weight": 0.4831046227315353
+        },
+        {
+          "feature": "vignette",
+          "weight": 0.4831046227315353
+        },
+        {
+          "feature": "and timing",
+          "weight": 0.48117123032544523
+        },
+        {
+          "feature": "any",
+          "weight": 0.48106465976299195
+        },
+        {
+          "feature": "before",
+          "weight": 0.48106465976299195
+        },
+        {
+          "feature": "before any",
+          "weight": 0.48106465976299195
+        },
+        {
+          "feature": "support",
+          "weight": 0.461631170210508
+        },
+        {
+          "feature": "actor treats",
+          "weight": 0.45904477906516916
+        },
+        {
+          "feature": "timing",
+          "weight": 0.45577945093260336
+        },
+        {
+          "feature": "of",
+          "weight": 0.44768476414936853
+        },
+        {
+          "feature": "treats",
+          "weight": 0.39664815942741005
+        },
+        {
+          "feature": "treats the",
+          "weight": 0.39664815942741005
+        },
+        {
+          "feature": "arrangement",
+          "weight": 0.35239910864391566
+        },
+        {
+          "feature": "or",
+          "weight": 0.34801763162506044
+        },
+        {
+          "feature": "routine",
+          "weight": 0.31666994523047726
+        },
+        {
+          "feature": "for",
+          "weight": 0.3148764529341389
+        },
+        {
+          "feature": "while",
+          "weight": 0.2875597232034867
+        },
+        {
+          "feature": "users",
+          "weight": 0.24468180886972715
+        },
+        {
+          "feature": "links",
+          "weight": 0.23611646590035104
+        }
+      ]
+    }
+  }
+}

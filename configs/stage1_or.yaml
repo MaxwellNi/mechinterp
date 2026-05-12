@@ -1,0 +1,220 @@
+seed: 20260512
+project:
+  name: mechinterp_or_stage1
+  version: v0.1.0
+  task: construct_laden_contrastive_stimulus_design
+
+or_definition:
+  positive_definition: >
+    Opportunity Recognition is the cognitive act of noticing a generalizable structure
+    in a scenario that could serve as the basis for a potential value-generating activity,
+    independent of subsequent evaluation or exploitation/action.
+  necessary_conditions:
+    - actor_observes_signal
+    - actor_notices_generalizable_structure
+    - structure_supports_potential_value_generation
+    - recognition_not_evaluation_or_action
+  exclusion_conditions:
+    - isolated_problem_only
+    - local_fix_only
+    - evaluation_only
+    - exploitation_only
+    - optimism_only
+    - innovation_without_signal_structure
+    - role_label_trigger_only
+
+forbidden_lexicon:
+  construct_labels:
+    - opportunity
+    - opportunities
+    - recognize
+    - recognition
+    - recognised
+    - recognized
+    - gap
+    - market gap
+    - unmet demand
+  role_labels:
+    - entrepreneur
+    - entrepreneurial
+    - founder
+    - cofounder
+    - ceo
+    - startup
+    - venture capitalist
+  direct_eval_labels:
+    - lucrative
+    - profitable
+    - scalable business
+  notes: >
+    Ban obvious target labels. Do not assume this is sufficient; diagnostics must still detect second-order leakage.
+
+constraints:
+  min_tokens: 60
+  max_tokens: 130
+  length_ratio_min: 0.80
+  length_ratio_max: 1.25
+  jaccard_min: 0.35
+  jaccard_max: 0.75
+  require_third_person: true
+  forbid_first_person: true
+  require_terminal_punctuation: true
+  max_reused_opening_per_batch: 1
+  require_same_pair_factors:
+    - domain
+    - actor_type
+    - setting
+    - activity
+    - signal
+
+factors:
+  domains:
+    - retail_service
+    - healthcare_operations
+    - education_training
+    - logistics
+    - public_services
+    - hospitality
+    - nonprofit_community
+    - workplace_tools
+    - agriculture_food
+    - local_media
+    - home_services
+    - climate_adaptation
+  actor_types:
+    - store_manager
+    - clinic_coordinator
+    - teacher
+    - dispatch_planner
+    - community_worker
+    - product_manager
+    - technician
+    - librarian
+    - operations_analyst
+  value_mechanisms:
+    - unmet_need_to_service
+    - repeated_frustration_to_workflow_tool
+    - resource_mismatch_to_matching_mechanism
+    - information_asymmetry_to_advisory_service
+    - underused_asset_to_shared_access
+    - repeated_exception_to_new_process
+    - informal_workaround_to_product_feature
+    - demand_cluster_to_bundled_offer
+  registers:
+    - neutral_third_person
+    - plain_professional
+  length_bands:
+    short: [60, 80]
+    medium: [81, 105]
+    long: [106, 130]
+
+failure_modes:
+  - id: local_fix_only
+    description: Actor treats recurring signal as a one-off operational issue and fixes only the immediate case.
+  - id: isolated_complaint
+    description: Actor frames the signal as an isolated complaint rather than a repeatable pattern.
+  - id: policy_enforcement
+    description: Actor responds by enforcing an existing rule without abstracting a generalizable structure.
+  - id: communication_only
+    description: Actor improves messaging or explanation but does not infer a value-generating structure.
+  - id: blame_or_deflection
+    description: Actor attributes the issue to user error, bad timing, or external inconvenience.
+  - id: pure_evaluation
+    description: Actor assesses feasibility/profit/risk without first recognizing a new structure.
+  - id: pure_exploitation
+    description: Actor takes action or launches something, but the scenario does not show recognition of a pattern.
+  - id: novelty_without_signal
+    description: Actor invents a novel idea not grounded in observed signals.
+  - id: optimism_without_structure
+    description: Actor reacts positively but no generalizable structure is identified.
+  - id: data_collection_only
+    description: Actor records or monitors incidents but does not interpret them.
+  - id: customer_service_recovery
+    description: Actor compensates or appeases affected users without seeing a broader structure.
+  - id: technical_debug_only
+    description: Actor diagnoses a technical fault as local debugging rather than an opportunity-relevant structure.
+  - id: resource_constraint_acceptance
+    description: Actor notices scarcity or bottleneck but treats it as an unavoidable limitation.
+  - id: moral_or_social_concern_only
+    description: Actor notices a social issue but does not connect it to a potential value-generating activity.
+
+templates:
+  present:
+    - id: present_signal_to_structure
+      opening_pattern: "A {actor_type} in {setting} notices that {signal}."
+      required_moves:
+        - observable_signal
+        - cross_case_generalization
+        - possible_value_mechanism
+        - no_evaluation_or_execution_required
+    - id: present_workaround_to_generalization
+      opening_pattern: "In {setting}, a {actor_type} sees the same workaround appear in several cases."
+      required_moves:
+        - repeated_workaround
+        - inferred_generalizable_structure
+        - potential_value_basis
+  absent:
+    - id: absent_local_fix
+      opening_pattern: "A {actor_type} in {setting} receives the same signal but treats it as local."
+      compatible_failure_modes:
+        - local_fix_only
+        - isolated_complaint
+        - policy_enforcement
+    - id: absent_admin_response
+      opening_pattern: "In {setting}, a {actor_type} records the incident and adjusts the immediate procedure."
+      compatible_failure_modes:
+        - communication_only
+        - data_collection_only
+        - customer_service_recovery
+
+generation:
+  batch_size: 5
+  target_pairs: 300
+  provider: mock
+  generator_ids:
+    - mock_rule_based_v1
+    - optional_llm_prompt_a
+    - optional_llm_prompt_b
+  prompt_templates:
+    - factorized_pair_prompt_v1
+    - anti_shortcut_prompt_v1
+  output_jsonl: data/stage1/raw/pairs.jsonl
+
+auditing:
+  output_jsonl: data/stage1/audited/audit_results.jsonl
+  fail_on_forbidden: true
+  fail_on_pair_factor_mismatch: true
+  compute_pair_metrics: true
+  compute_batch_metrics: true
+
+diagnostics:
+  models:
+    - tfidf_logistic_regression
+    - tfidf_linear_svm
+    - style_logistic_regression
+  cv_folds: 5
+  pair_grouped_cv: true
+  report_top_k_tokens: 50
+  output_dir: data/stage1/diagnostics
+
+filtering:
+  bias_score: combined_bias_score
+  drop_top_fraction: 0.10
+  repair_top_fraction: 0.10
+  preserve_balance_by:
+    - domain
+    - failure_mode
+    - template_id
+  output_jsonl: data/stage1/filtered/pairs_filtered.jsonl
+
+splits:
+  pair_integrity: true
+  random_train_dev_test: [0.70, 0.15, 0.15]
+  heldout:
+    domain:
+      holdout_domains: [climate_adaptation, local_media]
+    template:
+      holdout_template_ids: [present_workaround_to_generalization, absent_admin_response]
+    generator:
+      holdout_generator_ids: [optional_llm_prompt_b]
+  output_dir: data/stage1/splits

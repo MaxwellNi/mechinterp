@@ -1,0 +1,264 @@
+{
+  "n_pairs": 45,
+  "optional_language_heldout": "reserved_not_implemented_for_mvp",
+  "pair_integrity": true,
+  "splits": {
+    "domain": {
+      "domain_distribution_test": {
+        "climate_adaptation": 4,
+        "local_media": 4
+      },
+      "domain_distribution_train": {
+        "agriculture_food": 3,
+        "education_training": 4,
+        "healthcare_operations": 5,
+        "home_services": 3,
+        "hospitality": 4,
+        "logistics": 4,
+        "nonprofit_community": 3,
+        "public_services": 4,
+        "retail_service": 3,
+        "workplace_tools": 4
+      },
+      "failure_distribution_test": {
+        "communication_only": 1,
+        "data_collection_only": 2,
+        "novelty_without_signal": 2,
+        "pure_evaluation": 2,
+        "technical_debug_only": 1
+      },
+      "failure_distribution_train": {
+        "blame_or_deflection": 4,
+        "communication_only": 3,
+        "customer_service_recovery": 3,
+        "data_collection_only": 1,
+        "isolated_complaint": 4,
+        "local_fix_only": 2,
+        "moral_or_social_concern_only": 3,
+        "novelty_without_signal": 2,
+        "optimism_without_structure": 2,
+        "policy_enforcement": 4,
+        "pure_evaluation": 2,
+        "pure_exploitation": 2,
+        "resource_constraint_acceptance": 3,
+        "technical_debug_only": 2
+      },
+      "family": "domain",
+      "generator_distribution_test": {
+        "mock_rule_based_v1": 4,
+        "optional_llm_prompt_b": 4
+      },
+      "generator_distribution_train": {
+        "mock_rule_based_v1": 10,
+        "optional_llm_prompt_a": 16,
+        "optional_llm_prompt_b": 11
+      },
+      "label_balance_test": {
+        "OR_ABSENT": 8,
+        "OR_PRESENT": 8
+      },
+      "label_balance_train": {
+        "OR_ABSENT": 37,
+        "OR_PRESENT": 37
+      },
+      "leakage_checks": {
+        "heldout_in_train": [],
+        "pair_id_overlap": []
+      },
+      "n_test": 8,
+      "n_train": 37,
+      "template_distribution_test": {
+        "absent_admin_response": 4,
+        "absent_local_fix": 4,
+        "present_workaround_to_generalization": 8
+      },
+      "template_distribution_train": {
+        "absent_admin_response": 18,
+        "absent_local_fix": 19,
+        "present_signal_to_structure": 20,
+        "present_workaround_to_generalization": 17
+      }
+    },
+    "generator": {
+      "domain_distribution_test": {
+        "agriculture_food": 3,
+        "climate_adaptation": 4,
+        "education_training": 4,
+        "hospitality": 4
+      },
+      "domain_distribution_train": {
+        "healthcare_operations": 5,
+        "home_services": 3,
+        "local_media": 4,
+        "logistics": 4,
+        "nonprofit_community": 3,
+        "public_services": 4,
+        "retail_service": 3,
+        "workplace_tools": 4
+      },
+      "failure_distribution_test": {
+        "blame_or_deflection": 1,
+        "communication_only": 1,
+        "customer_service_recovery": 1,
+        "data_collection_only": 1,
+        "isolated_complaint": 1,
+        "local_fix_only": 1,
+        "moral_or_social_concern_only": 1,
+        "novelty_without_signal": 1,
+        "optimism_without_structure": 1,
+        "policy_enforcement": 2,
+        "pure_evaluation": 2,
+        "resource_constraint_acceptance": 1,
+        "technical_debug_only": 1
+      },
+      "failure_distribution_train": {
+        "blame_or_deflection": 3,
+        "communication_only": 3,
+        "customer_service_recovery": 2,
+        "data_collection_only": 2,
+        "isolated_complaint": 3,
+        "local_fix_only": 1,
+        "moral_or_social_concern_only": 2,
+        "novelty_without_signal": 3,
+        "optimism_without_structure": 1,
+        "policy_enforcement": 2,
+        "pure_evaluation": 2,
+        "pure_exploitation": 2,
+        "resource_constraint_acceptance": 2,
+        "technical_debug_only": 2
+      },
+      "family": "generator",
+      "generator_distribution_test": {
+        "optional_llm_prompt_b": 15
+      },
+      "generator_distribution_train": {
+        "mock_rule_based_v1": 14,
+        "optional_llm_prompt_a": 16
+      },
+      "label_balance_test": {
+        "OR_ABSENT": 15,
+        "OR_PRESENT": 15
+      },
+      "label_balance_train": {
+        "OR_ABSENT": 30,
+        "OR_PRESENT": 30
+      },
+      "leakage_checks": {
+        "heldout_in_train": [],
+        "pair_id_overlap": []
+      },
+      "n_test": 15,
+      "n_train": 30,
+      "template_distribution_test": {
+        "absent_admin_response": 8,
+        "absent_local_fix": 7,
+        "present_signal_to_structure": 7,
+        "present_workaround_to_generalization": 8
+      },
+      "template_distribution_train": {
+        "absent_admin_response": 14,
+        "absent_local_fix": 16,
+        "present_signal_to_structure": 13,
+        "present_workaround_to_generalization": 17
+      }
+    },
+    "random_train_dev_test": {
+      "label_balance_dev": {
+        "OR_ABSENT": 6,
+        "OR_PRESENT": 6
+      },
+      "label_balance_test": {
+        "OR_ABSENT": 8,
+        "OR_PRESENT": 8
+      },
+      "label_balance_train": {
+        "OR_ABSENT": 31,
+        "OR_PRESENT": 31
+      },
+      "leakage_checks": {
+        "pair_id_overlap": []
+      },
+      "n_dev": 6,
+      "n_test": 8,
+      "n_train": 31
+    },
+    "template": {
+      "domain_distribution_test": {
+        "climate_adaptation": 4,
+        "education_training": 4,
+        "healthcare_operations": 5,
+        "home_services": 3,
+        "hospitality": 4,
+        "local_media": 4,
+        "logistics": 4,
+        "nonprofit_community": 3,
+        "workplace_tools": 4
+      },
+      "domain_distribution_train": {
+        "agriculture_food": 3,
+        "public_services": 4,
+        "retail_service": 3
+      },
+      "failure_distribution_test": {
+        "blame_or_deflection": 2,
+        "communication_only": 4,
+        "customer_service_recovery": 2,
+        "data_collection_only": 3,
+        "isolated_complaint": 4,
+        "local_fix_only": 1,
+        "moral_or_social_concern_only": 3,
+        "novelty_without_signal": 4,
+        "optimism_without_structure": 1,
+        "policy_enforcement": 2,
+        "pure_evaluation": 4,
+        "pure_exploitation": 1,
+        "resource_constraint_acceptance": 1,
+        "technical_debug_only": 3
+      },
+      "failure_distribution_train": {
+        "blame_or_deflection": 2,
+        "customer_service_recovery": 1,
+        "local_fix_only": 1,
+        "optimism_without_structure": 1,
+        "policy_enforcement": 2,
+        "pure_exploitation": 1,
+        "resource_constraint_acceptance": 2
+      },
+      "family": "template",
+      "generator_distribution_test": {
+        "mock_rule_based_v1": 11,
+        "optional_llm_prompt_a": 12,
+        "optional_llm_prompt_b": 12
+      },
+      "generator_distribution_train": {
+        "mock_rule_based_v1": 3,
+        "optional_llm_prompt_a": 4,
+        "optional_llm_prompt_b": 3
+      },
+      "label_balance_test": {
+        "OR_ABSENT": 35,
+        "OR_PRESENT": 35
+      },
+      "label_balance_train": {
+        "OR_ABSENT": 10,
+        "OR_PRESENT": 10
+      },
+      "leakage_checks": {
+        "heldout_in_train": [],
+        "pair_id_overlap": []
+      },
+      "n_test": 35,
+      "n_train": 10,
+      "template_distribution_test": {
+        "absent_admin_response": 22,
+        "absent_local_fix": 13,
+        "present_signal_to_structure": 10,
+        "present_workaround_to_generalization": 25
+      },
+      "template_distribution_train": {
+        "absent_local_fix": 10,
+        "present_signal_to_structure": 10
+      }
+    }
+  }
+}
